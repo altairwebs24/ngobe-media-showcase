@@ -33,3 +33,4 @@ use the editor.
 
 - Keep the public site as five flat TanStack routes with one shared site shell so navigation stays consistent.
 - Store public photos and video in the `ngobe-media` Cloud bucket and resolve them through the shared media helper; public access is read-only so visitors can view assets without accounts.
+- Contact enquiries use an insert-only browser client policy with no visitor read access; the owner reads submissions in Cloud so visitor details stay private.

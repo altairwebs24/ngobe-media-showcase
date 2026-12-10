@@ -6,9 +6,9 @@ const bucketUrl = projectUrl
 const publicFile = (name: string) => (bucketUrl ? `${bucketUrl}/${name}` : "");
 
 export const ngobeMedia = {
-  logo: publicFile("logo.jpg"),
+  logo: publicFile("logo.png"),
   heroVideo: publicFile("hero-reel.mp4"),
-  heroPoster: publicFile("stage-overview.jpg"),
+  heroPoster: publicFile("hero-poster.jpg"),
   eventScreen: publicFile("coronation-screen.jpg"),
   productionTeam: publicFile("production-team.jpg"),
   stageOverview: publicFile("stage-overview.jpg"),

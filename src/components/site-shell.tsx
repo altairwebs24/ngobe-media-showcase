@@ -111,9 +111,9 @@ export function SiteFooter() {
           </div>
           <div className="site-footer-nav">
             <span className="footer-label">Get in touch</span>
-            <a href="tel:+2779372041">079 372 7041</a>
+            <a href="tel:+27793727041">079 372 7041</a>
             <a href="mailto:ngobemedia@gmail.com">ngobemedia@gmail.com</a>
-            <a href="https://wa.me/2779372041" target="_blank" rel="noreferrer">
+            <a href="https://wa.me/27793727041" target="_blank" rel="noreferrer">
               WhatsApp Ngobe Media
             </a>
           </div>
