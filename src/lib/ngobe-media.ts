@@ -1,0 +1,18 @@
+const projectUrl = import.meta.env["VITE_SUPABASE_URL"];
+const bucketUrl = projectUrl
+  ? `${projectUrl.replace(/\/+$/, "")}/storage/v1/object/public/ngobe-media`
+  : "";
+
+const publicFile = (name: string) => (bucketUrl ? `${bucketUrl}/${name}` : "");
+
+export const ngobeMedia = {
+  logo: publicFile("logo.jpg"),
+  heroVideo: publicFile("hero-reel.mp4"),
+  heroPoster: publicFile("stage-overview.jpg"),
+  eventScreen: publicFile("coronation-screen.jpg"),
+  productionTeam: publicFile("production-team.jpg"),
+  stageOverview: publicFile("stage-overview.jpg"),
+  ledSetup: publicFile("led-test-pattern.jpg"),
+  stageWide: publicFile("event-stage.jpg"),
+  auditorium: publicFile("auditorium.jpg"),
+};

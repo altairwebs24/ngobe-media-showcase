@@ -8,6 +8,13 @@
       "when": 1796900148353,
       "tag": "0000_ngobe_media_public_read",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796901151852,
+      "tag": "0001_create_contact_submissions",
+      "breakpoints": true
     }
   ]
 }

@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Ngobe Media site rules
+
+- Keep the public site as five flat TanStack routes with one shared site shell so navigation stays consistent.
+- Store public photos and video in the `ngobe-media` Cloud bucket and resolve them through the shared media helper; public access is read-only so visitors can view assets without accounts.
