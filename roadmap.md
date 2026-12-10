@@ -5,4 +5,4 @@
 - [x] Upload all final media to public Cloud storage.
 - [x] Verify all pages, mobile navigation, video playback and enquiry delivery.
 - [x] Run existing tests and save the completed site.
-- [ ] Add descriptive text overlays and captions to the site photographs.
+- [x] Add descriptive text overlays and captions to the site photographs.
