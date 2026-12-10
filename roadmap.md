@@ -7,3 +7,4 @@
 - [x] Run existing tests and save the completed site.
 - [x] Add descriptive text overlays and captions to the site photographs.
 - [x] Keep each photo overlay attached to its own image on mobile.
+- [x] Feature the 13th Gospel Music Awards stage video on the homepage.

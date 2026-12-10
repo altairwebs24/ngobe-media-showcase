@@ -962,6 +962,14 @@
 .home-work { padding-bottom: 70px; }
 .home-work-images { display: grid; grid-template-columns: 1.4fr 1fr; gap: 22px; }
 .home-work-images .photo-frame { aspect-ratio: 4 / 3; }
+.award-stage-project { padding-top: 24px; }
+.award-stage-heading { margin-bottom: 18px; }
+.award-stage-heading .section-marker { margin-bottom: 12px; }
+.award-stage-heading .section-title { margin-bottom: 0; }
+.award-stage-figure { margin: 0; }
+.award-stage-video-frame { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--secondary); }
+.award-stage-video-frame video { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.award-stage-caption { max-width: 42rem; margin: 0; padding-top: 12px; color: var(--muted-foreground); }
 .closing-band { margin-top: 60px; padding-block: 64px; background: var(--secondary); color: var(--secondary-foreground); }
 .closing-band .site-container { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .closing-band h2 { font-size: 3.2rem; line-height: 1.1; margin-bottom: 0; }

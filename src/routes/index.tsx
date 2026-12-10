@@ -12,10 +12,14 @@ export const Route = createFileRoute("/")({
 
 function Home() {
   const video = useRef<HTMLVideoElement>(null);
+  const awardsStageVideo = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(true);
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (reduced.matches) video.current?.pause();
+    if (reduced.matches) {
+      video.current?.pause();
+      awardsStageVideo.current?.pause();
+    }
   }, []);
   return <main id="main">
     <section className="reel-hero">
@@ -33,6 +37,29 @@ function Home() {
     <section id="our-world" className="site-container home-intro"><div><p className="section-marker">01 / Our world</p><h2 className="section-title">Great events start<br /><em>behind the scenes.</em></h2></div><div className="home-intro-copy"><p>From the first sound check to the final moment on stage, Ngobe Media brings the technical and creative support that makes your event come alive.</p><p>Based in Mbombela, we bring sound, screens and storytelling together — with a hands-on team that cares about every detail.</p><Link className="text-link" to="/about">Meet Ngobe Media <ArrowUpRight /></Link></div></section>
     <section className="site-container home-services"><div className="section-heading-row"><div><p className="section-marker">02 / What we do</p><h2 className="section-title">One event. <em>Every angle.</em></h2></div><Link className="text-link" to="/services">Explore services <ArrowUpRight /></Link></div><div className="service-preview-grid">{["Event sound", "LED screens & visuals", "Stage production", "Photography", "Videography", "Live streaming"].map((name, i) => <div className="service-preview" key={name}><span>0{i + 1}</span><h3>{name}</h3></div>)}</div></section>
     <section className="site-container home-work"><div className="section-heading-row"><div><p className="section-marker">03 / In the spotlight</p><h2 className="section-title">Made for <em>the moment.</em></h2></div><Link className="text-link" to="/work">See our work <ArrowUpRight /></Link></div><div className="home-work-images"><figure className="photo-figure"><div className="photo-frame"><img src={ngobeMedia.stageOverview} alt="Ngobe Media outdoor stage and LED screen setup" width="1280" height="845" loading="lazy" /><div className="photo-overlay"><span className="photo-overlay-kicker">On site with Ngobe Media</span><h3 className="photo-overlay-title">Stage. Sound. Screen.</h3></div></div><figcaption className="photo-caption"><h3>A stage built for the crowd</h3><p>Outdoor staging and LED screens bring the event into view.</p></figcaption></figure><figure className="photo-figure"><div className="photo-frame"><img src={ngobeMedia.productionTeam} alt="Ngobe Media team at the production desk" width="715" height="477" loading="lazy" /><div className="photo-overlay"><span className="photo-overlay-kicker">Behind the scenes</span><h3 className="photo-overlay-title">The crew behind the cues.</h3></div></div><figcaption className="photo-caption"><h3>A focused production team</h3><p>Our crew coordinates the details from the production desk.</p></figcaption></figure></div></section>
+    <section className="site-container award-stage-project" aria-labelledby="award-stage-title">
+      <div className="award-stage-heading">
+        <p className="section-marker">04 / Featured project</p>
+        <h2 className="section-title" id="award-stage-title">13th Gospel Music Awards <em>Stage</em></h2>
+      </div>
+      <figure className="award-stage-figure">
+        <div className="award-stage-video-frame">
+          <video
+            ref={awardsStageVideo}
+            src={ngobeMedia.awardsStageVideo}
+            poster={ngobeMedia.awardsStagePoster}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-labelledby="award-stage-title"
+            tabIndex={-1}
+          />
+        </div>
+        <figcaption className="award-stage-caption">Stage lighting and LED visuals from the 13th Gospel Music Awards.</figcaption>
+      </figure>
+    </section>
     <section className="closing-band"><div className="site-container"><h2>Have a moment<br />in mind? <em>Let’s make it.</em></h2><Button asChild size="lg"><Link to="/contact">Start a conversation <ArrowUpRight /></Link></Button></div></section>
   </main>;
 }

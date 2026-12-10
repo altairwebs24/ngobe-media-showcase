@@ -15,4 +15,6 @@ export const ngobeMedia = {
   ledSetup: publicFile("led-test-pattern.jpg"),
   stageWide: publicFile("event-stage.jpg"),
   auditorium: publicFile("auditorium.jpg"),
+  awardsStageVideo: publicFile("awards-stage.mp4"),
+  awardsStagePoster: publicFile("awards-stage-poster.jpg"),
 };
