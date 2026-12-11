@@ -462,6 +462,10 @@
   aspect-ratio: 4 / 3;
 }
 
+.about-founder-image {
+  aspect-ratio: 4 / 5;
+}
+
 .photo-figure {
   min-width: 0;
   margin: 0;
@@ -960,8 +964,10 @@
 .capabilities-band { display: flex; justify-content: space-evenly; flex-wrap: wrap; gap: 12px 24px; padding: 22px; border-bottom: 1px solid var(--border); font-size: .88rem; font-weight: 600; }
 .capabilities-band span::before { content: '✳'; color: var(--primary); margin-right: 12px; }
 .home-work { padding-bottom: 70px; }
-.home-work-images { display: grid; grid-template-columns: 1.4fr 1fr; gap: 22px; }
+.home-work-images { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .home-work-images .photo-frame { aspect-ratio: 4 / 3; }
+.home-work-images .photo-frame::after,
+.work-gallery .photo-frame::after { display: none; }
 .award-stage-project { padding-top: 24px; }
 .award-stage-heading { margin-bottom: 18px; }
 .award-stage-heading .section-marker { margin-bottom: 12px; }
